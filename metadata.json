@@ -1,0 +1,6 @@
+{
+  "name": "Roast & Ritual",
+  "description": "Artisanal coffee roasters and neighborhood cafe offering small-batch espresso, handcrafted drinks, fresh pastries, and table reservations across Pune, Mumbai, and Bengaluru.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
