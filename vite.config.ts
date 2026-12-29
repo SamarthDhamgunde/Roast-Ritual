@@ -18,7 +18,7 @@ export default defineConfig(() => {
           if (id.includes('node_modules')) return null;
           if (/\.(js|jsx|ts|tsx|css|html)$/.test(id)) {
             return {
-              code: code.replace(/(["'`(])\/src\/assets\//g, '$1/Roast-Ritual/src/assets/'),
+              code: code.replace(/(["'`(])\.?\/?src\/assets\//g, '$1/Roast-Ritual/src/assets/'),
               map: null,
             };
           }
