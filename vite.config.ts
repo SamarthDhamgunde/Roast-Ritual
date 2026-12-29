@@ -11,6 +11,20 @@ export default defineConfig(() => {
       react(),
       tailwindcss(),
       // Copies src/assets into dist/ so root-relative URLs like
+      {
+        name: 'fix-github-pages-asset-paths',
+        apply: 'build',
+        transform(code: string, id: string) {
+          if (id.includes('node_modules')) return null;
+          if (/\.(js|jsx|ts|tsx|css|html)$/.test(id)) {
+            return {
+              code: code.replace(/(["'`(])\/src\/assets\//g, '$1/Roast-Ritual/src/assets/'),
+              map: null,
+            };
+          }
+          return null;
+        },
+      },
       // "/src/assets/images/..." (e.g. generate_image output) still resolve
       // in production builds. Do not remove.
       {
