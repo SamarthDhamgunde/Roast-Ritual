@@ -20,31 +20,6 @@ Roast & Ritual is a responsive café storefront for an Indian specialty coffee r
 - Tailwind CSS 4
 - Lucide React icons
 
-## Run Locally
-
-### Prerequisites
-
-- [Bun](https://bun.sh/) installed
-
-### Install and start
-
-From the project root, run:
-
-```bash
-bun install
-bun run dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) in your browser. Vite's development server is configured to listen on all network interfaces.
-
-### Other commands
-
-```bash
-bun run build    # Create a production build in dist/
-bun run preview  # Preview the production build locally
-bun run lint     # Run the TypeScript compiler checks
-```
-
 ## App Pages
 
 | Route | Description |
@@ -56,8 +31,6 @@ bun run lint     # Run the TypeScript compiler checks
 | `/about` | Brand story, sourcing, and roasting |
 | `/locations` | Café information and table reservations |
 | `/contact` | Inquiry form and FAQs |
-
-Unknown routes redirect to the home page.
 
 ## Notes
 
